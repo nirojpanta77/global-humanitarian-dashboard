@@ -1,0 +1,52 @@
+[
+  {
+    "file": "summary_2018",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2018&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:30:20.188422+00:00"
+  },
+  {
+    "file": "summary_2019",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2019&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:30:28.590620+00:00"
+  },
+  {
+    "file": "summary_2020",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2020&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:30:50.622882+00:00"
+  },
+  {
+    "file": "summary_2021",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2021&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:31:17.371120+00:00"
+  },
+  {
+    "file": "summary_2022",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2022&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:31:34.075227+00:00"
+  },
+  {
+    "file": "summary_2023",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2023&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:32:03.460188+00:00"
+  },
+  {
+    "file": "summary_2024",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2024&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:32:35.649872+00:00"
+  },
+  {
+    "file": "summary_2025",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2025&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:33:00.867729+00:00"
+  },
+  {
+    "file": "summary_2026",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2026&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:33:15.008388+00:00"
+  },
+  {
+    "file": "summary_2027",
+    "url": "https://api.hpc.tools/v2/public/planSummary?year=2027&includeCaseloads=true&includeIndicators=true&includeFinancials=true",
+    "extracted_at": "2026-11-30T11:33:15.694066+00:00"
+  }
+]
