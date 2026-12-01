@@ -43,11 +43,12 @@ def extract_access(p,scope):
     for r in p['resources']:
         if r.get('format','').upper() not in {'XLSX','XLS','CSV'}:continue
         date=date_from_resource(r)
-        if not date:continue
+        print('ACCESS resource:',r.get('name'),r.get('format'),'date',date,flush=True)
         for f in frames(r):
             iso=col(f,['iso3','iso3 code','country iso3','country code','ISO'])
             overall=col(f,['humanitarian access index','humanitarian access score','overall access score','overall score','access severity','access score','humanitarian access severity'])
-            if not iso or not overall:continue
+            if not iso or not overall or not date:
+                print('ACCESS schema:',list(map(str,f.columns))[:45],flush=True);continue
             # Explicit country-only rows: reject sheets with duplicate countries or mixed geography.
             a=f[f[iso].astype(str).str.upper().isin(scope)].copy()
             if a.empty or a[iso].str.upper().duplicated().any():continue
