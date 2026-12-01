@@ -1,0 +1,3435 @@
+{
+  "observations": [
+    {
+      "iso3": "AFG",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/2b5fed9e-83d9-410e-b590-934e5be5dda3/download/acaps-humanitarian-access-dataset_dec_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2025-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/f5533ead-3bea-4dd4-a963-ca177dd5d120/download/acaps-humanitarian-access-dataset-july_2025.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NER",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-12-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-12-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/4ae60a3b-7538-4302-a30a-33013b838699/download/acaps-humanitarian-access-dataset_dec-_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "AFG",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "BFA",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CAF",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "CMR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "COL",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "ETH",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 0.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "GTM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 1.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HND",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "HTI",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MLI",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MMR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "MOZ",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "NGA",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SDN",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SLV",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SOM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SSD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "SYR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 2.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "TCD",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "UKR",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "VEN",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-07-01",
+      "metric": "access_overall",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_1",
+      "value": 5.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_2",
+      "value": 3.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    },
+    {
+      "iso3": "YEM",
+      "period": "2024-07-01",
+      "metric": "access_pillar_3",
+      "value": 4.0,
+      "source": "ACAPS",
+      "url": "https://data.humdata.org/dataset/b0e0bf77-29a3-46ee-9f78-1830e59c43d1/resource/23a20c24-d73f-4239-84bd-5b7f6514ee50/download/acaps-humanitarian-access-dataset-july_2024.xlsx",
+      "license": "cc-by"
+    }
+  ],
+  "status": {
+    "access": {
+      "records": 380,
+      "countries": 24,
+      "status": "ok"
+    },
+    "dtm": {
+      "status": "blocked",
+      "reason": "dataset license not approved: hdx-other"
+    }
+  }
+}
