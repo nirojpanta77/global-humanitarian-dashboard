@@ -1,0 +1,32 @@
+name: Refresh approved national context
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/refresh_approved_context.py', '.github/workflows/approved-context.yml']
+  schedule:
+    - cron: '23 7 1 * *'
+permissions:
+  contents: write
+concurrency:
+  group: approved-context
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pandas openpyxl xlrd
+      - run: python scripts/refresh_approved_context.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/context/approved_national.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh approved national context observations'
+            git pull --rebase
+            git push
+          fi
