@@ -13,6 +13,12 @@ def package(slug):
     p=get(HDX+'package_show',params={'id':slug}).json()['result']
     if p.get('private') or p.get('license_id','').lower() not in OPEN:raise ValueError('dataset license not approved: '+str(p.get('license_id')))
     return p
+def discover_access():
+    q=get(HDX+'package_search',params={'q':'humanitarian access','rows':100,'fq':'organization:acaps'}).json()['result']['results']
+    matches=[p for p in q if 'humanitarian access' in p.get('title','').lower() and not re.search(r'event|log|ukraine|core dataset',p.get('title',''),re.I)]
+    print('ACAPS catalogue candidates:',[(p['name'],p.get('license_id')) for p in matches],flush=True)
+    if not matches:raise ValueError('No ACAPS access dataset in HDX catalogue')
+    return [package(p['name']) for p in matches if p.get('license_id','').lower() in OPEN]
 def col(f,aliases):
     m={norm(c):c for c in f.columns}
     return next((m[norm(a)] for a in aliases if norm(a) in m),None)
@@ -60,6 +66,31 @@ def extract_access(p,scope):
                         out.append(dict(iso3=row[iso].upper(),period=date,metric=metric,value=float(v),source='ACAPS',url=r['url'],license=p['license_id']))
             break
     return out
+def extract_dtm(scope):
+    # HAPI's documented IDP source is IOM DTM. Check both source and export licenses.
+    origin=package('global-iom-dtm-from-api')
+    q=get(HDX+'package_search',params={'q':'title:"HDX HAPI" AND (idp OR displacement OR internally)','rows':100}).json()['result']['results']
+    candidates=[p for p in q if p.get('title','').lower().startswith('hdx hapi') and re.search(r'internally.displaced|idps',p.get('title',''),re.I)]
+    print('DTM HAPI candidates:',[(p['name'],p.get('license_id')) for p in candidates],flush=True)
+    out=[]
+    for candidate in candidates:
+        p=package(candidate['name'])
+        for r in p['resources']:
+            if r.get('format','').upper()!='CSV':continue
+            for f in frames(r):
+                required={'location_code','admin_level','assessment_type','population','reference_period_end','operation'}
+                if not required<=set(f.columns):continue
+                a=f[f.location_code.isin(scope)&f.admin_level.isin(['0','0.0'])&f.assessment_type.eq('BA')].copy()
+                if 'error' in a:a=a[a.error.fillna('').eq('')]
+                a=a[a.reference_period_end.str.match(r'^202[456]-\d\d-\d\d',na=False)]
+                a['period']=a.reference_period_end.str[:10]
+                a['value']=pd.to_numeric(a.population,errors='coerce')
+                a=a[a.value.notna()&(a.value>=0)]
+                for (iso,period),g in a.groupby(['location_code','period']):
+                    # Never sum or choose overlapping operations.
+                    if g.operation.nunique(dropna=False)!=1 or g.value.nunique()!=1:continue
+                    out.append(dict(iso3=iso,period=period,metric='dtm_idps',value=float(g.value.iloc[0]),source='IOM DTM via HDX HAPI',url=r['url'],license=p['license_id']))
+    return out
 def main():
     scope=set()
     with open('data/tables/plan_analytics/all_years.csv') as f:
@@ -68,10 +99,14 @@ def main():
     status={}
     rows=[]
     try:
-        p=package('humanitarian-access-dataset')
-        rows=extract_access(p,scope)
-        status['access']=dict(records=len(rows),countries=len({r['iso3'] for r in rows}),license=p['license_id'],status='ok' if rows else 'schema_or_coverage_unverified')
+        for p in discover_access():
+            rows.extend(extract_access(p,scope))
+        status['access']=dict(records=len(rows),countries=len({r['iso3'] for r in rows}),status='ok' if rows else 'schema_or_coverage_unverified')
     except Exception as e:status['access']={'status':'blocked','reason':str(e)[:200]}
+    try:
+        dtm=extract_dtm(scope);rows.extend(dtm)
+        status['dtm']=dict(status='ok' if dtm else 'no_unambiguous_national_baselines',records=len(dtm),countries=len({r['iso3'] for r in dtm}))
+    except Exception as e:status['dtm']={'status':'blocked','reason':str(e)[:200]}
     seen={}
     for r in rows:
         k=(r['iso3'],r['period'],r['metric'])
@@ -81,5 +116,5 @@ def main():
     # Never overwrite previously validated data with an empty extraction.
     if seen:path.write_text(json.dumps({'observations':list(seen.values()),'status':status},indent=2))
     print(json.dumps(status))
-    if not seen:raise SystemExit('No validated publicly licensed access observations')
+    if not seen:raise SystemExit('No validated publicly licensed national observations')
 if __name__=='__main__':main()
