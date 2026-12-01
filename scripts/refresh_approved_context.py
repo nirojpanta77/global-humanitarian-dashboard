@@ -43,28 +43,20 @@ def extract_access(p,scope):
     for r in p['resources']:
         if r.get('format','').upper() not in {'XLSX','XLS','CSV'}:continue
         date=date_from_resource(r)
-        print('ACCESS resource:',r.get('name'),r.get('format'),'date',date,flush=True)
+        if not date:continue
         for f in frames(r):
-            iso=col(f,['iso3','iso3 code','country iso3','country code','ISO'])
-            overall=col(f,['humanitarian access index','humanitarian access score','overall access score','overall score','access severity','access score','humanitarian access severity'])
-            if not iso or not overall or not date:
-                print('ACCESS schema:',list(map(str,f.columns))[:45],flush=True);continue
-            # Explicit country-only rows: reject sheets with duplicate countries or mixed geography.
-            a=f[f[iso].astype(str).str.upper().isin(scope)].copy()
-            if a.empty or a[iso].str.upper().duplicated().any():continue
-            if col(a,['admin1','admin2','subnational','province','district','region']):continue
-            metrics={'access_overall':(overall,5)}
-            for i in range(1,4):
-                k=col(a,[f'pillar {i}',f'pillar {i} score'])
-                if k:metrics[f'access_pillar_{i}']=(k,5)
-            for i in range(1,10):
-                k=col(a,[f'indicator {i}',f'indicator {i} score'])
-                if k:metrics[f'access_indicator_{i}']=(k,3)
-            for _,row in a.iterrows():
-                for metric,(k,mx) in metrics.items():
-                    v=pd.to_numeric(row[k],errors='coerce')
-                    if pd.notna(v) and 0<=v<=mx:
-                        out.append(dict(iso3=row[iso].upper(),period=date,metric=metric,value=float(v),source='ACAPS',url=r['url'],license=p['license_id']))
+            # Verified ACAPS national export columns from workbook inspection.
+            cols={'Crisis ID','P1','P2','P3','ACCESS','Country level','ISO'}
+            if not cols<=set(f.columns):continue
+            a=f[f['Country level'].fillna('').str.strip().str.lower().eq('yes') & f['ISO'].fillna('').str.strip().str.upper().isin(scope)].copy()
+            a['iso']=a['ISO'].str.strip().str.upper()
+            for iso,g in a.groupby('iso'):
+                # Conflicting national crisis records are not silently combined.
+                for metric,k,mx in [('access_overall','ACCESS',5),('access_pillar_1','P1',5),('access_pillar_2','P2',5),('access_pillar_3','P3',5)]:
+                    values=pd.to_numeric(g[k],errors='coerce').dropna().unique()
+                    if len(values)==1 and 0<=values[0]<=mx:
+                        out.append(dict(iso3=iso,period=date,metric=metric,value=float(values[0]),source='ACAPS',url=r['url'],license=p['license_id']))
+            print('ACAPS national export',date,'countries',a.iso.nunique(),flush=True)
             break
     return out
 def extract_dtm(scope):
